@@ -1,0 +1,75 @@
+.tutorial {
+    display           : flex;
+    justify-content   : c;
+    align-items       : center;
+    margin            : 20px 10%;
+    // border         : 1px solid black;
+    gap               : 30px;
+
+    .video {
+        // border          : 1px solid black;
+        background-color: rgba(128, 128, 128, 0.1);
+        border          : none;
+        border-radius   : 14px;
+        overflow        : hidden;
+
+        iframe {
+            height: 260px;
+            width : 460px;
+        }
+
+        .video-title {
+            font-size  : 24px;
+            font-weight: 600;
+            color      : rgba(0, 0, 0, 0.75);
+            margin     : 16px 8px;
+
+        }
+    }
+
+    .new {
+        display        : flex;
+        flex-wrap      : wrap;
+        align-items    : center;
+        justify-content: space-around;
+        flex           : 1;
+        gap            : 20px;
+
+        .item {
+            flex           : 46%;
+            margin         : 0;
+            width          : 396;
+            height         : 96px;
+            display        : flex;
+            justify-content: space-between;
+            align-items    : center;
+            gap            : 20px;
+            background     : rgba(128, 128, 128, 0.05);
+            border         : none;
+            border-radius  : 3px;
+            overflow       : hidden;
+
+            .title {
+                // border         : 1px solid black;
+                text-decoration: none;
+                color          : black;
+            }
+
+            .title:hover {
+                text-decoration: underline;
+            }
+
+            .img {
+                // border : 1px solid black;
+                z-index: 1;
+
+                img {
+                    height       : 96px;
+                    width        : 96px;
+                    border-radius: 10px;
+                    scale        : (0.9);
+                }
+            }
+        }
+    }
+}

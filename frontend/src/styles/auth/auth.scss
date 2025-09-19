@@ -1,0 +1,239 @@
+.Auth {
+    // border          : 1px solid black;
+    padding         : 128px 24px;
+    height          : max-content;
+    width           : 100%;
+    display         : flex;
+    background-color: rgba(228, 213, 192, 0.1);
+
+    justify-content: center;
+    align-items    : center;
+    gap            : 15%;
+
+
+    .color-blue {
+        color      : rgb(25, 117, 220);
+        font-weight: 550;
+    }
+
+    .image {
+        // border: 1px solid black;
+        width : max-content;
+        height: max-content;
+
+        img {
+            width : 500px;
+            height: 466.255px;
+        }
+    }
+
+    .form {
+        // border          : 1px solid black;
+        width           : max-content;
+        height          : max-content;
+        padding         : 24px;
+        display         : flex;
+        justify-content : space-around;
+        align-items     : center;
+        flex-direction  : column;
+        background-color: white;
+
+        .header-auth {
+            display        : flex;
+            justify-content: center;
+            gap            : 32px;
+            border         : none;
+            border-bottom  : 1px solid rgba(128, 128, 128, 0.3);
+            margin-bottom  : 10px;
+            height         : max-content;
+
+
+
+            div:nth-child(1),
+            div:nth-child(2) {
+                // border            : 1px solid black;
+                width             : 184px;
+                height            : 44px;
+                display           : flex;
+                justify-content   : center;
+                align-items       : center;
+                // border         : none;
+
+
+            }
+
+            .convert-color {
+                border-bottom   : 2px solid rgb(25, 117, 220) !important;
+                color           : rgb(25, 117, 220);
+                // border       : 1px solid black;
+            }
+
+
+        }
+
+        .body {
+            width: max-content;
+
+            .login {
+                display           : flex;
+                justify-content   : space-around;
+                align-items       : center;
+                flex-direction    : column;
+                // border         : 1px solid black;
+
+
+
+
+                .login-footer {
+                    // border         : 1px solid black;
+                    width          : 100%;
+                    display        : flex;
+                    justify-content: space-between;
+                    align-items    : center;
+                    font-size      : 16px;
+                    padding        : 10px 0px;
+                }
+
+                .btn-login {
+                    width           : 100%;
+                    padding         : 12px 20px;
+                    font-size       : 16px;
+                    color           : white;
+                    font-weight     : 500;
+                    background-color: rgba(128, 128, 128, 0.3);
+                    outline         : none;
+                    border          : none;
+                    border-radius   : 2px;
+                }
+
+                .login-social {
+                    text-align: center;
+                    font-size : 17px;
+
+                    .social-icon {
+                        font-size: 20px;
+
+                        :nth-child(1),
+                        :nth-child(2) {
+                            margin: 10px;
+                        }
+
+                        :nth-child(1) {
+                            color: rgb(25, 117, 220);
+                        }
+                    }
+                }
+
+            }
+
+            .register {
+                // border: 1px solid black;
+
+                .otp {
+                    display        : flex;
+                    justify-content: space-around;
+                    align-items    : center;
+                    height         : 50px;
+
+                    :nth-child(1) {
+                        color      : black;
+                        font-size  : 15px;
+                        font-weight: 600;
+                    }
+
+                    input {
+                        line-height: 24px;
+                        width      : 100px;
+                        outline    : none;
+                        text-align : center;
+                    }
+                }
+
+                .btn-register {
+                    width           : 100%;
+                    padding         : 12px 20px;
+                    font-size       : 16px;
+                    color           : white;
+                    font-weight     : 500;
+                    background-color: rgba(128, 128, 128, 0.3);
+                    outline         : none;
+                    border          : none;
+                    border-radius   : 2px;
+
+                }
+            }
+        }
+
+        .footer {
+            // border     : 1px solid black;
+            width      : 100%;
+            line-height: 20px;
+            padding    : 24px;
+            margin-top : 32px;
+            text-align : center;
+            border-top : 0.8px solid rgba(128, 128, 128, 0.3);
+
+
+        }
+
+    }
+
+}
+
+.email,
+.password {
+    width        : 400px;
+    line-height  : 24px;
+    padding      : 8px 12px;
+    border       : 0.8px solid gray;
+    outline      : none;
+    border-radius: 3px;
+    position     : relative;
+
+}
+
+.email-title,
+.password-title {
+    display    : flex;
+    align-items: flex-start;
+    width      : 100%;
+    font-weight: 500;
+    font-size  : 15px;
+}
+
+
+.email-error {
+    // border         : 1px solid black;
+    width          : 100%;
+    display        : flex;
+    justify-content: space-between;
+    align-items    : center;
+    color          : red;
+
+}
+
+.password-error {
+    // border         : 1px solid black;
+    width          : 100%;
+    display        : flex;
+    justify-content: space-between;
+    align-items    : center;
+    color          : red;
+
+}
+
+
+.icon-password {
+    position : absolute;
+    top      : 100px;
+    right    : 10px;
+    font-size: 16px;
+}
+
+.icon-hidden {
+    position: relative;
+    top     : 100px;
+
+    font-size: 16px;
+
+}

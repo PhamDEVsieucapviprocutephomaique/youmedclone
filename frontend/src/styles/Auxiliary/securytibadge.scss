@@ -1,0 +1,64 @@
+.securitybadge {
+    text-align   : center;
+    // border    : 1px solid black;
+    margin       : 2% 20%;
+
+    .title {
+        // border: 1px solid black;
+        margin: 10px;
+
+        div:nth-child(1) {
+            font-size  : 34px;
+            font-weight: 600;
+            line-height: 40px;
+        }
+
+        div:nth-child(2) {
+            color    : rgba(0, 0, 0, 0.6);
+            font-size: 17px;
+        }
+    }
+
+    .body {
+        // border : 1px solid black;
+        display: flex;
+
+        .item {
+            // border         : 1px solid black;
+            display        : flex;
+            justify-content: space-between;
+            align-items    : center;
+            flex-direction : column;
+            flex           : 1;
+
+            .img-container {
+                // border          : 1px solid black;
+                width           : 60px;
+                height          : 60px;
+                display         : flex;
+                justify-content : center;
+                align-items     : center;
+                margin          : 20px 0px;
+                background-color: rgb(25, 117, 220);
+                border-radius   : 50%;
+                border          : none;
+
+                .img {
+                    color    : white;
+                    font-size: 40px;
+                }
+            }
+
+            div:nth-child(2) {
+                margin     : 10% 10%;
+                flex       : 1;
+                font-weight: 500;
+            }
+        }
+    }
+
+    .footer {
+        // border: 1px solid black;
+        margin: 10px 25%;
+    }
+}

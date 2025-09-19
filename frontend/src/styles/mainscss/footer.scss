@@ -1,0 +1,153 @@
+*{
+    box-sizing: border-box;
+    
+}
+.background-color{
+background-color:  rgb(249 250 251);
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    flex-direction: column;
+    color: rgb(31, 41, 55);
+    margin-left: 170px;
+    margin-right: 170px;
+
+    a{
+        text-decoration: none;
+        color: rgb(31, 41, 55);
+    }
+    a:hover{
+        text-decoration:underline;
+    }
+
+    .main-footer{
+        // border:1px solid red;
+        display: flex;
+        justify-content: space-between;
+        align-items: top;
+        .title{
+            padding-top: 24px;
+            padding-bottom: 24px;
+            font-weight: 600;
+        }
+        .company{
+            // border:1px solid red;
+            flex: 3;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-direction: column;
+            padding:24px 16px;
+            span{
+                font-weight: 600;
+            }
+            :nth-child(1){
+                font-weight: 600;
+            }
+        }
+        .about-youmed{
+            // border:1px solid red;
+            display: flex;
+            flex: 1.5;
+            // justify-content: space-between;
+            align-items: flex-start;
+            flex-direction: column;
+            a{
+                margin-top: 8px;
+                :nth-child(1){
+                    margin-top: 0;
+                }
+            }
+            
+            
+
+        }
+        .services{
+            // border:1px solid red;
+            flex: 2;
+            display: flex;
+            align-items: flex-start;
+            flex-direction: column;
+            a{
+                margin-top: 8px;
+                :nth-child(1){
+                    margin-top: 0;
+                }
+            }
+
+        }
+        .support{
+            // border:1px solid red;
+            flex: 2;
+            display: flex;
+            align-items: flex-start;
+            flex-direction: column;
+            a{
+                margin-top: 8px;
+                :nth-child(1){
+                    margin-top: 0;
+                }
+            }
+
+        }
+    }
+    .connect{
+        // border:2px solid red;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 16px;
+        padding: 24px 24px;
+        border-bottom: 1px solid rgb(229, 231, 235);
+
+        .social{
+            // border:1px solid red;
+            display: flex;
+            justify-content:left;
+            align-items: top;
+            flex-direction: column;
+            :nth-child(1){
+                font-weight: 600;
+            }
+
+            :nth-child(2){
+                // border:1px solid red;
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+                a{
+                    margin:0 4px;
+                }
+
+            }
+
+        }
+        .certification{
+            // border:1px solid red;
+            display: flex;
+            align-items: center;
+
+            img{
+                width: 79px;
+                height: 30px;
+                margin: 0 4px;
+            }
+
+        }
+
+    }
+    .note-footer{
+        // border:1px solid red;
+        padding: 24px 16px;
+        text-align: center;
+        font-size: 14px;
+
+
+    }
+
+    
+}
+}

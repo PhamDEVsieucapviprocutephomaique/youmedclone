@@ -1,0 +1,165 @@
+.slick-doctor {
+    width             : 100%;
+    height            : max-content;
+    // border         : 1px solid red;
+    display           : flex;
+    justify-content   : center;
+    align-items       : center;
+    flex-direction    : column;
+    padding           : 32px;
+    user-select       : none;
+
+    .header-slick {
+        width          : 83%;
+        display        : flex;
+        justify-content: space-between;
+        align-items    : center;
+        margin-bottom  : 20px;
+
+        .title {
+            font-size  : 22px;
+            font-weight: 600;
+        }
+
+        :nth-child(2) {
+            display         : flex;
+            justify-content : space-between;
+            align-items     : center;
+            gap             : 10px;
+            color           : white;
+            background-color: rgb(25, 117, 220);
+            padding         : 4px 6px;
+            border          : none;
+            border-radius   : 20px;
+
+            .header-icon {
+                z-index    : 1;
+                color      : white;
+                font-size  : 24px;
+                font-weight: 600
+            }
+        }
+    }
+
+    .slider-container {
+        width      : 84%;
+        height     : 278px;
+        user-select: none;
+
+
+        .slide {
+            position: relative;
+
+            .slick-prev,
+            .slick-next {
+                // background-color: rgba(128, 128, 128, 0.4);
+                width        : 40px;
+                height       : 40px;
+                position     : absolute;
+                border-radius: 50%;
+
+            }
+
+            .slick-prev:hover,
+            .slick-next:hover {
+                background-color: rgba(25, 117, 220, 0.8);
+
+            }
+
+            .slick-arrow::before,
+            .sli {
+                color    : rgba(0, 0, 0, 0.9) !important;
+                font-size: 20px;
+                position : relative;
+                top      : 2px;
+                z-index  : 1;
+            }
+
+
+            .slick-list {
+                height: 100%;
+
+                overflow-x : auto;
+                overflow-y : hidden;
+                white-space: nowrap;
+
+                // width      : max-content;
+                .item {
+                    width          : 278.5px;
+                    height         : 260px;
+                    display        : flex !important;
+                    justify-content: center;
+                    align-items    : center;
+
+                    .item-content {
+                        display        : flex;
+                        justify-content: space-between;
+                        align-items    : center;
+                        flex-direction : column;
+                        border-radius  : 10px;
+                        border         : 1px solid rgba(128, 128, 128, 0.4);
+                        width          : 94%;
+                        height         : 96%;
+
+                        .avatar {
+                            width        : 80px;
+                            height       : 80px;
+                            margin-top   : 20px;
+                            border-radius: 50%;
+                            color        : rgba(128, 128, 128, 0.4);
+                            border       : 1px solid rgba(128, 128, 128, 0.4);
+                        }
+
+                        .name {
+                            text-align   : center;
+                            margin-bottom: 20px;
+
+                            .name-user {
+                                font-size  : 20px;
+                                font-weight: 600;
+                            }
+
+                            .name-specialty {
+                                margin-top: 6px;
+                                font-size : 16px;
+                            }
+
+                        }
+
+                        .booknow {
+
+                            width          : 100%;
+                            display        : flex;
+                            justify-content: space-between;
+                            align-items    : center;
+                            padding        : 12px 8px;
+                            border-top     : 1px solid rgba(128, 128, 128, 0.4);
+
+                            .icon {}
+                        }
+                    }
+
+                    .item-content:hover .name-user {
+                        color          : rgba(25, 117, 220);
+                        text-decoration: underline;
+
+                    }
+
+                    .item-content:hover .booknow {
+                        color: rgba(25, 117, 220);
+                    }
+
+                    // :nth-child(1) {
+                    //     border: 1px solid black;
+                    // }
+
+                }
+
+            }
+
+
+
+        }
+
+    }
+}

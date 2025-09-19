@@ -1,0 +1,95 @@
+.hs-container {
+    background-color: rgb(25, 117, 220);
+    width           : 100%;
+    position        : relative;
+    height          : 520px;
+
+
+    .hs-main {
+        // background-color: red;
+        position : absolute;
+        top      : 50%;
+        left     : 50%;
+        transform: translate(-50%, -50%);
+        z-index  : 1;
+        width    : 60%;
+
+        .hs-title {
+            width          : 100%;
+            display        : flex;
+            flex-direction : column;
+            justify-content: center;
+            align-items    : center;
+
+            div:nth-child(1) {
+                font-size  : 40px;
+                color      : white;
+                font-weight: 600;
+                text-align : center;
+                padding    : 5px;
+
+            }
+
+            div:nth-child(2) {
+                font-size  : 20px;
+                color      : white;
+                font-weight: 300;
+                text-align : center;
+                padding    : 5px;
+                max-width  : 68%;
+            }
+        }
+
+        .search {
+            padding            : 5px;
+            // background-color: aqua;
+            position           : relative;
+
+            .icon-search {
+                position : absolute;
+                font-size: 25px;
+                right    : 10px;
+                top      : 50%;
+                transform: translate(0, -50%);
+                color    : rgba(128, 128, 128, 0.8);
+
+
+            }
+
+            input {
+                height: 46px;
+                width : 100%;
+                border: 2px solid rgba(128, 128, 128, 0.3);
+                ;
+                border-radius: 26px;
+                font-size    : 16px;
+                position     : relative;
+                padding      : 20px;
+            }
+
+            input::placeholder {
+                position : absolute;
+                top      : 50%;
+                transform: translate(0, -50%);
+            }
+
+            input:focus {
+                outline: none;
+            }
+        }
+    }
+
+    .hs-image {
+        position: absolute;
+        right   : 0px;
+        bottom  : 0px;
+        height  : 520px;
+        width   : 676px;
+
+        img {
+            width : 100%;
+            height: 100%;
+        }
+
+    }
+}
